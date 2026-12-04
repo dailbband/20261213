@@ -1,0 +1,4 @@
+# 개발·테스트용 (CI 와 동일)
+-r requirements.txt
+pytest>=7
+ruff>=0.4

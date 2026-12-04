@@ -1,0 +1,4 @@
+# 실행에 필요한 패키지
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7

@@ -1,0 +1,28 @@
+# 비밀 값 — 절대 커밋 금지
+.env
+.env.*
+
+# 파이썬
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# 분석 결과물(언제든 재생성 가능)
+out/
+out_*/
+
+# 대용량 덤프는 저장소에 넣지 않는다 (samples/ 의 4 MB 샘플만 예외)
+*.bin
+!samples/adc_dump.bin
+big/
+
+# 에이전트 개인 설정
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
