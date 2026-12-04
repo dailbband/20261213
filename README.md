@@ -1,6 +1,7 @@
 # adcscope — 대용량 ADC 덤프·장비 에러 로그 글리치 분석기
 
-> 인공지능특론세미나 기말 과제 · LLM 코딩 에이전트(Claude)를 활용한 전기·전자 현업 자동화 도구
+> 인공지능특론세미나 기말 과제 · 최은송 (2025301597)  
+> LLM 코딩 에이전트(Claude)를 활용한 전기·전자 현업 자동화 도구
 
 기가바이트 단위의 **원시 ADC 덤프**와 같은 시간대의 **장비 통신 에러 로그**를 함께 읽어서
 
@@ -45,8 +46,8 @@ ADC 보드나 센서 모듈을 디버깅하면 "가끔 값이 튄다"는 현상�
 Python 3.10 이상 (Windows / macOS / Linux, CI 에서 Ubuntu·Windows × Py3.10·3.12 검증)
 
 ```bash
-git clone https://github.com/<계정>/adc-glitch-analyzer.git
-cd adc-glitch-analyzer
+git clone https://github.com/dailbband/20261213.git
+cd 20261213
 
 python -m venv .venv
 # Windows PowerShell:  .venv\Scripts\Activate.ps1
@@ -222,7 +223,7 @@ HTML 리포트 화면:
 ## 9. 저장소 구성
 
 ```
-adc-glitch-analyzer/
+20261213/
 ├── README.md               ← 이 문서
 ├── CLAUDE.md               ← 코딩 에이전트용 프로젝트 규칙
 ├── requirements.txt / requirements-dev.txt / pyproject.toml
