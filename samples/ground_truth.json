@@ -1,0 +1,247 @@
+{
+ "fs": 1000000.0,
+ "n_samples": 2000000,
+ "seed": 7,
+ "signal": {
+  "f0_hz": 1000.0,
+  "level_dbfs": -1.0,
+  "noise_sigma_code": 1.1,
+  "h2_dbc": -72,
+  "h3_dbc": -78,
+  "spur_hz": 50000,
+  "spur_dbfs": -88
+ },
+ "events": [
+  {
+   "kind": "SPIKE",
+   "start": 19567,
+   "end": 19570,
+   "amp": 1378
+  },
+  {
+   "kind": "SATURATION",
+   "start": 33467,
+   "end": 33507,
+   "rail": 1
+  },
+  {
+   "kind": "STUCK",
+   "start": 107761,
+   "end": 108100
+  },
+  {
+   "kind": "SPIKE",
+   "start": 189547,
+   "end": 189550,
+   "amp": -707
+  },
+  {
+   "kind": "SPIKE",
+   "start": 195477,
+   "end": 195479,
+   "amp": 565
+  },
+  {
+   "kind": "SPIKE",
+   "start": 293322,
+   "end": 293324,
+   "amp": -928
+  },
+  {
+   "kind": "SPIKE",
+   "start": 299446,
+   "end": 299448,
+   "amp": 1153
+  },
+  {
+   "kind": "SPIKE",
+   "start": 429751,
+   "end": 429754,
+   "amp": 1019
+  },
+  {
+   "kind": "SPIKE",
+   "start": 437055,
+   "end": 437056,
+   "amp": -1294
+  },
+  {
+   "kind": "SPIKE",
+   "start": 473025,
+   "end": 473027,
+   "amp": -1294
+  },
+  {
+   "kind": "SATURATION",
+   "start": 601720,
+   "end": 601747,
+   "rail": 1
+  },
+  {
+   "kind": "SPIKE",
+   "start": 623372,
+   "end": 623373,
+   "amp": 169
+  },
+  {
+   "kind": "SPIKE",
+   "start": 705803,
+   "end": 705804,
+   "amp": 999
+  },
+  {
+   "kind": "SPIKE",
+   "start": 735030,
+   "end": 735031,
+   "amp": -1221
+  },
+  {
+   "kind": "SPIKE",
+   "start": 737907,
+   "end": 737910,
+   "amp": 843
+  },
+  {
+   "kind": "SPIKE",
+   "start": 763122,
+   "end": 763124,
+   "amp": -1130
+  },
+  {
+   "kind": "STUCK",
+   "start": 777415,
+   "end": 777715
+  },
+  {
+   "kind": "SPIKE",
+   "start": 795967,
+   "end": 795968,
+   "amp": -455
+  },
+  {
+   "kind": "SPIKE",
+   "start": 805108,
+   "end": 805110,
+   "amp": -418
+  },
+  {
+   "kind": "SPIKE",
+   "start": 855657,
+   "end": 855658,
+   "amp": 640
+  },
+  {
+   "kind": "STUCK",
+   "start": 865727,
+   "end": 866057
+  },
+  {
+   "kind": "SPIKE",
+   "start": 869428,
+   "end": 869430,
+   "amp": -392
+  },
+  {
+   "kind": "SPIKE",
+   "start": 991079,
+   "end": 991081,
+   "amp": -617
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1069523,
+   "end": 1069524,
+   "amp": -1430
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1101433,
+   "end": 1101436,
+   "amp": 924
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1115872,
+   "end": 1115873,
+   "amp": 609
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1147682,
+   "end": 1147685,
+   "amp": -516
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1177344,
+   "end": 1177345,
+   "amp": -1436
+  },
+  {
+   "kind": "STUCK",
+   "start": 1245058,
+   "end": 1245264
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1321590,
+   "end": 1321592,
+   "amp": -750
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1335279,
+   "end": 1335282,
+   "amp": -1474
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1575683,
+   "end": 1575686,
+   "amp": -846
+  },
+  {
+   "kind": "SATURATION",
+   "start": 1629863,
+   "end": 1629993,
+   "rail": 1
+  },
+  {
+   "kind": "SATURATION",
+   "start": 1741355,
+   "end": 1741529,
+   "rail": 1
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1869903,
+   "end": 1869906,
+   "amp": 1361
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1883519,
+   "end": 1883520,
+   "amp": 1153
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1895530,
+   "end": 1895532,
+   "amp": 934
+  },
+  {
+   "kind": "SPIKE",
+   "start": 1913765,
+   "end": 1913768,
+   "amp": 726
+  }
+ ],
+ "log": {
+  "lines": 131,
+  "causal_errors": 27,
+  "background": 11,
+  "burst_at": "2026-11-28 14:00:01.550000",
+  "malformed": 3
+ }
+}

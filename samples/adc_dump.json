@@ -1,0 +1,9 @@
+{
+  "fs": 1000000.0,
+  "bits": 12,
+  "dtype": "int16",
+  "signed": true,
+  "vref": 1.0,
+  "start_time": "2026-11-28T14:00:00.250000",
+  "channel": "CH0"
+}
